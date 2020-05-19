@@ -12,9 +12,7 @@ Taking the uni dimensional case of the x-direction:
 
 ![](https://github.com/bosho86/BallisticMobility/blob/master/moment.png)
 
-And if we consider the kinetic limit, where the diffusive electron or hole mobility tends to infinite:
-
-We could integrate the grounded source to the drain results in an energy balance for the kinectic electrons flowing from the contacts to the channel, as shown in the following figure.
+And if we consider the kinetic limit, where the diffusive electron or hole mobility tends to infinite and we could integrate the grounded source to the drain results in an energy balance for the kinectic electrons flowing from the contacts to the channel, as shown in the following figure.
 ![](https://github.com/bosho86/BallisticMobility/blob/master/grafica.png)
 
 ![](https://github.com/bosho86/BallisticMobility/blob/master/contacts.png)
