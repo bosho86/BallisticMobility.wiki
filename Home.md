@@ -6,10 +6,14 @@ Sentaurus Device is an advanced multidimensional device simulator capable of sim
 https://www.synopsys.com/silicon/tcad/device-simulation/sentaurus-device.html
 
 The derivation of both models stars from the simple first moment of the Boltzmann transport equation (BTE):
+![](https://github.com/bosho86/BallisticMobility/blob/master/boltzman.png)
 
 Taking the uni dimensional case of the x-direction:
 
 And if we consider the kinetic limit, where the diffusive electron or hole mobility tends to infinite:
 
-We could integrate the grounded source to the drain results in an energy balance for the kinectic electrons flowing from the contacts to the channel.
+We could integrate the grounded source to the drain results in an energy balance for the kinectic electrons flowing from the contacts to the channel, as shown in the following figure.
+![](https://github.com/bosho86/BallisticMobility/blob/master/grafica.png)
+
+![](https://github.com/bosho86/BallisticMobility/blob/master/contacts.png)
 
