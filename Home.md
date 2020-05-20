@@ -24,9 +24,13 @@ Then the ballistic velocity of the thermionic electrons (the electrons flowing o
 Then the electron ballistic mobility model can be expressed as the following:
 
 ![](https://github.com/bosho86/BallisticMobility/blob/master/ballisticmobility.png)
-
+The following model was implemented as an object that the simulator interpreted inside the class and mobility constructor of its software architecture. The following results were obtainted.
 
 ![](https://github.com/bosho86/BallisticMobility/blob/master/result.png)
+
+As seen from the previous figure int the case of a lower drain-source voltage VDS=50mV, there is still a mismatch in the on current. The reason behind this problem, is the Quasi-Fermi Energy, becomes a resistor in the drain contact therefore affecting the driving force of the denominator of the ballistic mobility expression and violating the principle of charge conservation.
+
+Due to this shortcoming, an improved model of electron ballistic mobility that accounts for charge conservation was developed.
 
 For a more detailed derivation please visit:
 
