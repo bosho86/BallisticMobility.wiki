@@ -33,7 +33,18 @@ The last figure shows the current transfer characteristics of the studied device
 
 As seen from the previous figure int the case of a lower drain-source voltage VDS=50mV, there is still a mismatch in the on current. The reason behind this problem, is the Quasi-Fermi Energy, becomes a resistor in the drain contact therefore affecting the driving force of the denominator of the ballistic mobility expression and violating the principle of charge conservation.
 
-Due to this shortcoming, an improved model of electron ballistic mobility that accounts for charge conservation was developed.
+Due to this shortcoming, an improved model of electron ballistic mobility that accounts for charge conservation was developed. Thus:
+
+![](https://github.com/bosho86/BallisticMobility/blob/master/chargeconservation.png)
+
+assures that the calculated electron density of at the top of the conduction barrier is the same at a low drain bias source as the electron density inside of the channel. Thus the current, j at the x point where the conduction band energy is the maximum will be the same as the current at the drain contact, ensuring charge conservation across the whole device.
+
+See next figure to visualize this:
+
+
+Finally, the new ballistic electron speed can be calculated in the following form:
+
+
 
 For a more detailed derivation please visit:
 
