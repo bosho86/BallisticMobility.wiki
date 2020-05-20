@@ -44,7 +44,7 @@ See next figure to visualize this:
 
 Finally, the new ballistic electron speed can be calculated in the following form:
 
-
+![](https://github.com/bosho86/BallisticMobility/blob/master/speed.png)
 
 
 For a more detailed derivation please visit:
