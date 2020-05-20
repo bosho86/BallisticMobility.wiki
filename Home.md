@@ -23,3 +23,9 @@ Then the ballistic velocity of the thermionic electrons (the electrons flowing o
 
 Then the electron ballistic mobility model can be expressed as the following:
 
+![](https://github.com/bosho86/BallisticMobility/blob/master/ballisticmobility.png)
+
+For a more detailed derivation please visit:
+
+https://www.sciencedirect.com/science/article/abs/pii/S0038110118306439
+
