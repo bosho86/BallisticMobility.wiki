@@ -21,5 +21,5 @@ And if we consider the kinetic limit, where the diffusive electron or hole mobil
 Then the ballistic velocity of the thermionic electrons (the electrons flowing over the energy barrier) can be calculated in the following form, where the injection velocity (vinj) is the drain-source voltage divided by the thermal voltage.
 ![](https://github.com/bosho86/BallisticMobility/blob/master/contacts.png)
 
-Then the ballistic model can
+Then the electron ballistic mobility model can be expressed as the following:
 
