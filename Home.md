@@ -29,6 +29,8 @@ The following model was implemented as an object that the simulator interpreted 
 
 ![](https://github.com/bosho86/BallisticMobility/blob/master/result.png)
 
+The last figure shows the current transfer characteristics of the studied devices. The legend, states the Qtx is the atomistic quantum transport simulation to compare our models. The legend ud, is the diffusive mobility with a constant value and the ub is the ballistic mobility.
+
 As seen from the previous figure int the case of a lower drain-source voltage VDS=50mV, there is still a mismatch in the on current. The reason behind this problem, is the Quasi-Fermi Energy, becomes a resistor in the drain contact therefore affecting the driving force of the denominator of the ballistic mobility expression and violating the principle of charge conservation.
 
 Due to this shortcoming, an improved model of electron ballistic mobility that accounts for charge conservation was developed.
